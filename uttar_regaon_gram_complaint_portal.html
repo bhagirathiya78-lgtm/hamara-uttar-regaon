@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>हमारा उत्तर रेगांव | ग्राम शिकायत पोर्टल</title>
+<style>
+:root{--green:#145c3a;--green2:#1d784b;--ink:#17251d;--muted:#65756b;--bg:#f4f7f4;--line:#dfe8e1;--white:#fff;--gold:#f0b84b}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(120deg,#10452d,#1c7548);color:#fff;padding:22px max(18px,calc((100% - 1100px)/2))}
+.brand{display:flex;align-items:center;gap:13px}.logo{width:52px;height:52px;border-radius:15px;background:#ffffff20;display:grid;place-items:center;font-size:27px}
+h1{font-size:clamp(22px,4vw,32px);margin:0}header p{margin:5px 0 0;color:#d7eee0}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.navbtn{border:1px solid #ffffff55;color:#fff;background:#ffffff12;border-radius:10px;padding:10px 14px;font:inherit;cursor:pointer}.navbtn.active,.navbtn:hover{background:#fff;color:var(--green)}
+main{max-width:1100px;margin:25px auto;padding:0 16px}.hero{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;justify-content:space-between;gap:20px;align-items:center;box-shadow:0 5px 20px #183c2510}.hero h2{margin:0 0 8px;font-size:25px}.hero p{color:var(--muted);margin:0;line-height:1.6}.heroicon{font-size:58px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}.card,.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}.card strong{display:block;font-size:22px;color:var(--green)}.card span{font-size:14px;color:var(--muted)}
+.panel{margin:16px 0}.panel h3{margin:0 0 15px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:14px;font-weight:650}input,select,textarea{font:inherit;padding:11px 12px;border:1px solid #cbd8ce;border-radius:10px;background:#fff;width:100%;color:var(--ink)}textarea{min-height:105px;resize:vertical}
+button.primary{background:var(--green);color:#fff;border:0;border-radius:10px;padding:12px 17px;font:inherit;font-weight:650;cursor:pointer}button.primary:hover{background:var(--green2)}button.secondary{background:#edf4ef;color:var(--green);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font:inherit;cursor:pointer}
+.note{background:#fff8e9;border:1px solid #f0dfb9;padding:12px 14px;border-radius:10px;color:#72541b;font-size:13px;line-height:1.5}
+.hidden{display:none!important}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:650px}th,td{text-align:left;padding:11px;border-bottom:1px solid var(--line);font-size:14px}th{background:#f2f7f3;color:#355943}.pill{display:inline-block;border-radius:20px;padding:4px 9px;background:#fff2d6;color:#77530c;font-size:12px}.pill.done{background:#e2f5e8;color:#17613a}.empty{color:var(--muted);padding:20px;text-align:center}
+footer{text-align:center;color:var(--muted);padding:25px;font-size:13px}
+@media(max-width:700px){.cards{grid-template-columns:1fr 1fr}.hero{align-items:flex-start}.heroicon{font-size:38px}.grid{grid-template-columns:1fr}.field.full{grid-column:auto}}
+@media(max-width:420px){.cards{grid-template-columns:1fr}.navbtn{flex:1}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="logo">🏡</div><div><h1>हमारा उत्तर रेगांव</h1><p>ग्राम शिकायत एवं समाधान पोर्टल</p></div></div>
+ <nav>
+  <button class="navbtn active" data-tab="home">मुख्य पृष्ठ</button>
+  <button class="navbtn" data-tab="new">शिकायत दर्ज करें</button>
+  <button class="navbtn" data-tab="track">शिकायत की स्थिति</button>
+  <button class="navbtn" data-tab="admin">प्रशासन पैनल</button>
+ </nav>
+</header>
+<main>
+<section id="home">
+ <div class="hero"><div><h2>आपकी समस्या, हमारा प्रयास</h2><p>गाँव की समस्या बताइए। शिकायत दर्ज कीजिए और उसकी प्रगति देखिए।<br>मिलकर बनाएँ स्वच्छ, सुरक्षित और विकसित उत्तर रेगांव।</p><br><button class="primary" onclick="show('new')">+ नई शिकायत दर्ज करें</button></div><div class="heroicon">🌱</div></div>
+ <div class="cards"><div class="card"><strong>📢</strong><span>सभी ग्रामीणों के लिए खुला पोर्टल</span></div><div class="card"><strong>🧑‍💼</strong><span>सरपंच, सचिव और ग्राम समिति द्वारा प्रबंधन</span></div><div class="card"><strong>🔎</strong><span>शिकायत की स्थिति ट्रैक करें</span></div></div>
+ <div class="panel"><h3>शिकायत किन विषयों पर कर सकते हैं?</h3><div class="grid"><div>🚰 पानी की समस्या</div><div>💡 बिजली की समस्या</div><div>🛣️ सड़क की समस्या</div><div>🧹 साफ-सफाई</div><div>🚿 नाली एवं जल निकासी</div><div>📋 सरकारी योजना / अन्य</div></div></div>
+
+ <div class="panel"><h3>ग्राम पंचायत उत्तर रेगांव – संपर्क</h3>
+  <p style="color:var(--muted);margin-top:-6px">शिकायत एवं पंचायत संबंधी जानकारी के लिए संपर्क करें।</p>
+  <div class="grid">
+   <div><b>सचिव</b><br>📞 <a href="tel:8251013762">82510 13762</a></div>
+   <div><b>सहायता केंद्र</b><br>📞 <a href="tel:7724922586">7724922586</a></div>
+   <div><b>सरपंच</b><br>📞 <a href="tel:7987822382">79878 22382</a></div>
+  </div>
+ </div>
+ <div class="note">यह वेबसाइट अभी प्रारंभिक डेमो है। वास्तविक सार्वजनिक उपयोग से पहले सुरक्षित सर्वर, साझा डेटाबेस, लॉगिन और डेटा सुरक्षा जोड़ना आवश्यक है।</div>
+</section>
+<section id="new" class="hidden">
+ <div class="panel"><h3>नई शिकायत दर्ज करें</h3><form id="complaintForm" class="grid">
+  <div class="field"><label for="person">शिकायतकर्ता का नाम *</label><input id="person" required maxlength="80" placeholder="पूरा नाम"></div>
+  <div class="field"><label for="mobile">मोबाइल नंबर *</label><input id="mobile" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकों का नंबर"></div>
+  <div class="field"><label for="category">शिकायत का प्रकार *</label><select id="category" required><option value="">चुनें</option><option>पानी की समस्या</option><option>बिजली की समस्या</option><option>सड़क की समस्या</option><option>नाली / जल निकासी</option><option>साफ-सफाई</option><option>सरकारी योजना</option><option>स्वास्थ्य / अन्य</option></select></div>
+  <div class="field"><label for="place">मोहल्ला / स्थान *</label><input id="place" required placeholder="समस्या का स्थान"></div>
+  <div class="field full"><label for="detail">समस्या का पूरा विवरण *</label><textarea id="detail" required maxlength="1500" placeholder="समस्या कब से है और क्या समाधान चाहिए?"></textarea></div>
+  <div class="field full"><button class="primary" type="submit">शिकायत जमा करें</button></div>
+ </form><p id="created" class="note hidden"></p></div>
+</section>
+<section id="track" class="hidden">
+ <div class="panel"><h3>शिकायत की स्थिति देखें</h3><div class="grid"><div class="field"><label for="ticket">शिकायत नंबर</label><input id="ticket" placeholder="जैसे UTR-123456"></div><div class="field" style="justify-content:end"><button class="primary" onclick="trackComplaint()">स्थिति खोजें</button></div></div><div id="trackResult"></div></div>
+</section>
+<section id="admin" class="hidden">
+ <div class="panel"><h3>प्रशासन पैनल</h3><div class="note">डेमो मोड: नीचे की सूची केवल इसी ब्राउज़र में दर्ज नमूना शिकायतें दिखाती है। यह सुरक्षित वास्तविक प्रशासन लॉगिन नहीं है। सार्वजनिक वेबसाइट पर इसे प्रकाशित करने से पहले व्यक्तिगत लॉगिन और सर्वर-आधारित अधिकार अनिवार्य हैं।</div><br><div class="tablewrap"><table><thead><tr><th>शिकायत नंबर</th><th>नाम</th><th>विषय</th><th>स्थान</th><th>स्थिति</th><th>अपडेट</th></tr></thead><tbody id="adminRows"></tbody></table></div></div>
+</section>
+</main>
+<footer>उत्तर रेगांव ग्राम शिकायत एवं समाधान पोर्टल · जनहित में</footer>
+<script>
+const KEY='uttarRegaonComplaints_v1';
+function all(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return[]}}
+function save(a){localStorage.setItem(KEY,JSON.stringify(a))}
+function show(id){document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));if(id==='admin')renderAdmin();window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('.navbtn').forEach(b=>b.addEventListener('click',()=>show(b.dataset.tab)));
+document.getElementById('complaintForm').addEventListener('submit',e=>{
+ e.preventDefault();const a=all();const id='UTR-'+Math.floor(100000+Math.random()*900000);
+ const item={id,name:person.value.trim(),mobile:mobile.value.trim(),category:category.value,place:place.value.trim(),detail:detail.value.trim(),status:'नई शिकायत',date:new Date().toLocaleDateString('hi-IN')};
+ a.unshift(item);save(a);created.textContent='आपकी शिकायत डेमो में दर्ज हुई। शिकायत नंबर: '+id+' — इसे संभालकर रखें।';created.classList.remove('hidden');e.target.reset();
+});
+function trackComplaint(){const id=ticket.value.trim().toUpperCase();const x=all().find(v=>v.id===id);trackResult.innerHTML=x?`<div class="panel"><b>${x.id}</b><p>${escapeHtml(x.category)} · ${escapeHtml(x.place)}</p><span class="pill ${x.status==='समाधान हो गया'?'done':''}">${escapeHtml(x.status)}</span><p>${escapeHtml(x.detail)}</p><small>दर्ज दिनांक: ${escapeHtml(x.date)}</small></div>`:'<p class="empty">इस ब्राउज़र के डेमो रिकॉर्ड में यह शिकायत नंबर नहीं मिला।';}
+function renderAdmin(){const rows=all();adminRows.innerHTML=rows.length?rows.map(x=>`<tr><td>${x.id}</td><td>${escapeHtml(x.name)}</td><td>${escapeHtml(x.category)}</td><td>${escapeHtml(x.place)}</td><td><span class="pill ${x.status==='समाधान हो गया'?'done':''}">${escapeHtml(x.status)}</span></td><td><select aria-label="स्थिति बदलें" onchange="updateStatus('${x.id}',this.value)"><option ${x.status==='नई शिकायत'?'selected':''}>नई शिकायत</option><option ${x.status==='कार्यवाही जारी'?'selected':''}>कार्यवाही जारी</option><option ${x.status==='समाधान हो गया'?'selected':''}>समाधान हो गया</option></select></td></tr>`).join(''):'<tr><td colspan="6" class="empty">अभी कोई डेमो शिकायत दर्ज नहीं है।</td></tr>'}
+function updateStatus(id,status){const a=all();const x=a.find(v=>v.id===id);if(x){x.status=status;save(a);renderAdmin()}}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+</script>
+</body></html>
